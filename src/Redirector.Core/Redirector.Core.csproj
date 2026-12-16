@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Ortak motor: mTLS ters tünel (Redirector.Tunnel ad alanı) + UPnP (Redirector.Upnp ad alanı).
+       tunel ve upnp komut satırı araçları ile USBReDirector arayüzü bunu kullanır. -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Redirector</RootNamespace>
+  </PropertyGroup>
+
+</Project>
