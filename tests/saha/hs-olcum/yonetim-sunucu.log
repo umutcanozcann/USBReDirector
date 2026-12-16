@@ -1,0 +1,16 @@
+10:16:14.448 Tunnel listening on 0.0.0.0:47241; local usbip on 127.0.0.1:2222
+10:16:14.471 Server certificate fingerprint B25BD1402A1296B062B4F82BE34E7D11F053BB7BABECA645D13A1CF6106A7F64
+10:16:17.855 UPnP: Mapping open: 193.192.114.127:47241/TCP -> 192.168.1.173:47241 (lease 3600 s)
+10:16:25.562 Client connected: 'milas-ssh' 193.192.114.127:5960 (Tls13, TLS_AES_256_GCM_SHA384)
+10:46:18.235 UPnP: Mapping open: 193.192.114.127:47241/TCP -> 192.168.1.173:47241 (lease 3600 s)
+10:46:52.603 Client disconnected: 'milas-ssh'
+10:46:57.201 Client connected: 'milas-ssh' 31.142.16.75:5779 (Tls13, TLS_AES_256_GCM_SHA384)
+10:52:10.010 Session 3 closed (milas-ssh, 11.5 s, 0.0 MB)
+10:52:12.391 Throughput client→server 0.06 MB/s, server→client 0.00 MB/s, sessions 0, RTT last 388 / avg 92.1 ms
+10:55:41.584 Session 5 closed (milas-ssh, 13.7 s, 0.0 MB)
+10:59:14.355 Session 6 closed (milas-ssh, 10.3 s, 0.0 MB)
+11:02:25.870 Session 8 closed (milas-ssh, 2.3 s, 0.0 MB)
+11:02:56.283 Session 9 closed (milas-ssh, 24.5 s, 0.0 MB)
+11:02:57.858 Client disconnected: 'milas-ssh'
+11:03:04.144 Client connected: 'milas-ssh' 193.192.114.127:4759 (Tls13, TLS_AES_256_GCM_SHA384)
+11:03:12.267 Client disconnected: 'milas-ssh'

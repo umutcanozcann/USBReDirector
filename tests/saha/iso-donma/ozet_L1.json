@@ -1,0 +1,1826 @@
+[
+{
+"sn": 0,
+"sub": 0,
+"ret": 0,
+"acik": 0,
+"gec_med": 0,
+"gec_max": 0,
+"urb_st": {},
+"pk_st": {},
+"bos": 0,
+"baslik": 0,
+"veri_kb": 0.0,
+"err": 0,
+"eof": 0,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 1,
+"sub": 0,
+"ret": 0,
+"acik": 0,
+"gec_med": 0,
+"gec_max": 0,
+"urb_st": {},
+"pk_st": {},
+"bos": 0,
+"baslik": 0,
+"veri_kb": 0.0,
+"err": 0,
+"eof": 0,
+"unl": 2,
+"rul": 2
+},
+{
+"sn": 5,
+"sub": 0,
+"ret": 0,
+"acik": 0,
+"gec_med": 0,
+"gec_max": 0,
+"urb_st": {},
+"pk_st": {},
+"bos": 0,
+"baslik": 0,
+"veri_kb": 0.0,
+"err": 0,
+"eof": 0,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 6,
+"sub": 0,
+"ret": 0,
+"acik": 0,
+"gec_med": 0,
+"gec_max": 0,
+"urb_st": {},
+"pk_st": {},
+"bos": 0,
+"baslik": 0,
+"veri_kb": 0.0,
+"err": 0,
+"eof": 0,
+"unl": 1,
+"rul": 1
+},
+{
+"sn": 9,
+"sub": 0,
+"ret": 0,
+"acik": 0,
+"gec_med": 0,
+"gec_max": 0,
+"urb_st": {},
+"pk_st": {},
+"bos": 0,
+"baslik": 0,
+"veri_kb": 0.0,
+"err": 0,
+"eof": 0,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 11,
+"sub": 21,
+"ret": 5,
+"acik": 16,
+"gec_med": 53.0,
+"gec_max": 84.3,
+"urb_st": {
+"0": 5
+},
+"pk_st": {
+"0": 640
+},
+"bos": 0,
+"baslik": 640,
+"veri_kb": 0.0,
+"err": 0,
+"eof": 0,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 12,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 20.8,
+"gec_max": 817.0,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 1208,
+"veri_kb": 3592.1,
+"err": 0,
+"eof": 28,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 13,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 41.5,
+"gec_max": 945.8,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 895,
+"veri_kb": 3823.9,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 14,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 32.0,
+"gec_max": 948.6,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 887,
+"veri_kb": 3770.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 15,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 28.6,
+"gec_max": 961.3,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 921,
+"veri_kb": 3816.2,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 16,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 24.5,
+"gec_max": 957.3,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 859,
+"veri_kb": 3765.1,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 17,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 19.0,
+"gec_max": 956.5,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3870.1,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 18,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 24.9,
+"gec_max": 965.7,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 904,
+"veri_kb": 3968.7,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 19,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 41.8,
+"gec_max": 951.4,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 895,
+"veri_kb": 3874.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 20,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 26.0,
+"gec_max": 967.2,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 902,
+"veri_kb": 3940.0,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 21,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 43.6,
+"gec_max": 941.9,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 897,
+"veri_kb": 3863.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 22,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 37.0,
+"gec_max": 956.0,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3913.9,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 23,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 42.3,
+"gec_max": 949.2,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 873,
+"veri_kb": 3876.8,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 24,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 28.2,
+"gec_max": 964.0,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 890,
+"veri_kb": 3834.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 25,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 28.9,
+"gec_max": 964.8,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3917.2,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 26,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 23.6,
+"gec_max": 963.4,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 904,
+"veri_kb": 3921.8,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 27,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 39.5,
+"gec_max": 947.7,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 897,
+"veri_kb": 3861.0,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 28,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 33.5,
+"gec_max": 957.1,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3921.7,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 29,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 31.2,
+"gec_max": 954.5,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 885,
+"veri_kb": 3869.6,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 30,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 37.0,
+"gec_max": 953.3,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 913,
+"veri_kb": 3915.8,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 31,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 34.6,
+"gec_max": 954.7,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 870,
+"veri_kb": 3864.1,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 32,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 22.8,
+"gec_max": 968.7,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 903,
+"veri_kb": 3929.3,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 33,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 34.0,
+"gec_max": 947.8,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 893,
+"veri_kb": 3856.1,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 34,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 32.8,
+"gec_max": 956.5,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3885.8,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 35,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 42.5,
+"gec_max": 951.0,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 910,
+"veri_kb": 3799.1,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 36,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 21.6,
+"gec_max": 964.5,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 887,
+"veri_kb": 3865.8,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 37,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 24.5,
+"gec_max": 958.6,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 870,
+"veri_kb": 3734.1,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 38,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 28.1,
+"gec_max": 955.2,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 910,
+"veri_kb": 3688.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 39,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 32.5,
+"gec_max": 955.9,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 889,
+"veri_kb": 4021.7,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 40,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 26.0,
+"gec_max": 964.2,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3854.7,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 41,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 30.1,
+"gec_max": 957.6,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 902,
+"veri_kb": 3964.7,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 42,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 33.2,
+"gec_max": 956.9,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 888,
+"veri_kb": 3924.5,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 43,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 53.7,
+"gec_max": 940.4,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 870,
+"veri_kb": 3894.4,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 44,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 32.0,
+"gec_max": 957.1,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 895,
+"veri_kb": 3816.7,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 45,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 28.5,
+"gec_max": 962.9,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 896,
+"veri_kb": 3922.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 46,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 27.4,
+"gec_max": 965.2,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 901,
+"veri_kb": 3930.6,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 47,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 37.4,
+"gec_max": 948.5,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 891,
+"veri_kb": 3963.9,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 48,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 25.1,
+"gec_max": 962.7,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 899,
+"veri_kb": 4308.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 49,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 44.6,
+"gec_max": 941.1,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 880,
+"veri_kb": 4179.8,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 50,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 28.9,
+"gec_max": 962.1,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 882,
+"veri_kb": 3949.8,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 51,
+"sub": 50,
+"ret": 63,
+"acik": 3,
+"gec_med": 25.5,
+"gec_max": 964.6,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 882,
+"veri_kb": 3737.2,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 52,
+"sub": 0,
+"ret": 3,
+"acik": 0,
+"gec_med": 944.3,
+"gec_max": 959.6,
+"urb_st": {
+"0": 3
+},
+"pk_st": {
+"0": 384
+},
+"bos": 0,
+"baslik": 58,
+"veri_kb": 161.7,
+"err": 0,
+"eof": 2,
+"unl": 2,
+"rul": 2
+},
+{
+"sn": 53,
+"sub": 0,
+"ret": 0,
+"acik": 0,
+"gec_med": 0,
+"gec_max": 0,
+"urb_st": {},
+"pk_st": {},
+"bos": 0,
+"baslik": 0,
+"veri_kb": 0.0,
+"err": 0,
+"eof": 0,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 54,
+"sub": 31,
+"ret": 15,
+"acik": 16,
+"gec_med": 132.0,
+"gec_max": 244.4,
+"urb_st": {
+"0": 15
+},
+"pk_st": {
+"0": 1920
+},
+"bos": 0,
+"baslik": 1087,
+"veri_kb": 396.9,
+"err": 0,
+"eof": 3,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 55,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 26.1,
+"gec_max": 970.2,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 861,
+"veri_kb": 3520.7,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 56,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 30.1,
+"gec_max": 959.5,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 858,
+"veri_kb": 3452.5,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 57,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 33.7,
+"gec_max": 957.0,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 885,
+"veri_kb": 3751.1,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 58,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 29.9,
+"gec_max": 954.0,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 902,
+"veri_kb": 3967.1,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 59,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 25.4,
+"gec_max": 965.2,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 890,
+"veri_kb": 3942.2,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 60,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 25.8,
+"gec_max": 964.1,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 870,
+"veri_kb": 4165.8,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 61,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 25.6,
+"gec_max": 963.8,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 924,
+"veri_kb": 4071.3,
+"err": 0,
+"eof": 31,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 62,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 53.0,
+"gec_max": 954.9,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 869,
+"veri_kb": 3811.7,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 63,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 21.8,
+"gec_max": 970.5,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3882.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 64,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 35.0,
+"gec_max": 955.4,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3809.1,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 65,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 24.7,
+"gec_max": 967.1,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 892,
+"veri_kb": 3870.8,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 66,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 26.2,
+"gec_max": 965.1,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 895,
+"veri_kb": 3805.9,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 67,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 19.9,
+"gec_max": 964.9,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 902,
+"veri_kb": 3857.3,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 68,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 28.0,
+"gec_max": 962.0,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 865,
+"veri_kb": 3804.4,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 69,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 19.8,
+"gec_max": 961.4,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 901,
+"veri_kb": 3866.7,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 70,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 33.3,
+"gec_max": 956.6,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 891,
+"veri_kb": 3788.9,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 71,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 31.3,
+"gec_max": 959.8,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 896,
+"veri_kb": 3857.2,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 72,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 30.2,
+"gec_max": 956.0,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 902,
+"veri_kb": 3796.2,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 73,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 21.2,
+"gec_max": 969.5,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 889,
+"veri_kb": 3856.6,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 74,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 23.6,
+"gec_max": 970.1,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 868,
+"veri_kb": 3806.8,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 75,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 36.6,
+"gec_max": 939.8,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 902,
+"veri_kb": 3871.1,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 76,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 25.1,
+"gec_max": 966.1,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 893,
+"veri_kb": 3794.3,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 77,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 27.9,
+"gec_max": 955.0,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 895,
+"veri_kb": 3863.5,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 78,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 33.2,
+"gec_max": 959.7,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3797.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 79,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 33.4,
+"gec_max": 958.4,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 899,
+"veri_kb": 3851.4,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 80,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 34.3,
+"gec_max": 955.8,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 859,
+"veri_kb": 3810.2,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 81,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 28.7,
+"gec_max": 962.3,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 920,
+"veri_kb": 3844.4,
+"err": 0,
+"eof": 31,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 82,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 34.4,
+"gec_max": 957.1,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 883,
+"veri_kb": 3784.6,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 83,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 29.6,
+"gec_max": 957.2,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 890,
+"veri_kb": 3866.5,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 84,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 20.5,
+"gec_max": 967.8,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3801.0,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 85,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 24.6,
+"gec_max": 960.2,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 899,
+"veri_kb": 3871.8,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 86,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 15.5,
+"gec_max": 965.9,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 883,
+"veri_kb": 3813.5,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 87,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 32.5,
+"gec_max": 949.9,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 908,
+"veri_kb": 3862.5,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 88,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 24.7,
+"gec_max": 961.2,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 893,
+"veri_kb": 3864.5,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 89,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 53.7,
+"gec_max": 939.7,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 866,
+"veri_kb": 3814.8,
+"err": 0,
+"eof": 29,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 90,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 20.4,
+"gec_max": 957.0,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 900,
+"veri_kb": 3797.9,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 91,
+"sub": 63,
+"ret": 63,
+"acik": 16,
+"gec_med": 25.5,
+"gec_max": 964.2,
+"urb_st": {
+"0": 63
+},
+"pk_st": {
+"0": 8064
+},
+"bos": 0,
+"baslik": 895,
+"veri_kb": 3863.7,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 92,
+"sub": 62,
+"ret": 62,
+"acik": 16,
+"gec_med": 35.5,
+"gec_max": 946.7,
+"urb_st": {
+"0": 62
+},
+"pk_st": {
+"0": 7936
+},
+"bos": 0,
+"baslik": 897,
+"veri_kb": 3801.8,
+"err": 0,
+"eof": 30,
+"unl": 0,
+"rul": 0
+},
+{
+"sn": 93,
+"sub": 0,
+"ret": 16,
+"acik": 0,
+"gec_med": 858.6,
+"gec_max": 953.9,
+"urb_st": {
+"0": 16
+},
+"pk_st": {
+"0": 2048
+},
+"bos": 0,
+"baslik": 210,
+"veri_kb": 985.5,
+"err": 0,
+"eof": 7,
+"unl": 2,
+"rul": 2
+}
+]

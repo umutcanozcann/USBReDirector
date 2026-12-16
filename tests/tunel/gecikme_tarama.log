@@ -1,0 +1,25 @@
+﻿[1/4] ek RTT 0 ms: istemci yeniden baslatiliyor
+[zero-copy] blok 1024 KB: 4.24 MB/s (7.6 sn, 32 MB) port=1 disk 1.9 sn, SHA esit=True
+[low-latency] disk/dosya gelmedi (harf=H): 1
+Sonuc: D:\CODE\Claude\USBReDirector_r1\tests\adim0\okuma-20261017-204422.json
+
+[2/4] ek RTT 20 ms: istemci yeniden baslatiliyor
+[zero-copy] blok 1024 KB: 0.76 MB/s (42.3 sn, 32 MB) port=1 disk 9.79 sn, SHA esit=True
+[low-latency] disk/dosya gelmedi (harf=): error: Device not found by bus id.
+Sonuc: D:\CODE\Claude\USBReDirector_r1\tests\adim0\okuma-20261017-204624.json
+
+[3/4] ek RTT 50 ms: istemci yeniden baslatiliyor
+[zero-copy] disk/dosya gelmedi (harf=): error: Device in error state.
+[low-latency] disk/dosya gelmedi (harf=): error: Device in error state.
+Sonuc: D:\CODE\Claude\USBReDirector_r1\tests\adim0\okuma-20261017-204832.json
+
+[4/4] ek RTT 100 ms: istemci yeniden baslatiliyor
+[zero-copy] disk/dosya gelmedi (harf=): error: Device in error state.
+[low-latency] disk/dosya gelmedi (harf=): error: Device in error state.
+Sonuc: D:\CODE\Claude\USBReDirector_r1\tests\adim0\okuma-20261017-205040.json
+
+
+OZET
+   0 ms  zero-copy      4.24 MB/s  SHA=True
+  20 ms  zero-copy      0.76 MB/s  SHA=True
+Sonuc: D:\CODE\Claude\USBReDirector_r1\tests\tunel\gecikme-20261017-205040.json

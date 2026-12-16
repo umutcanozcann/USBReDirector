@@ -1,0 +1,74 @@
+[
+ {
+  "backend": "MSMF",
+  "istenen": "640x480",
+  "acildi": true,
+  "ilk_kare_sn": 30.6,
+  "kare": 77,
+  "basarisiz_okuma": 0,
+  "fps": 12.6,
+  "gercek": "640x480",
+  "ort_parlaklik": 117.9,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmesiz\\kare_MSMF_640x480.jpg"
+ },
+ {
+  "backend": "MSMF",
+  "istenen": "1280x720/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 31.52,
+  "kare": 70,
+  "basarisiz_okuma": 0,
+  "fps": 11.7,
+  "gercek": "1280x720",
+  "ort_parlaklik": 106.0,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmesiz\\kare_MSMF_1280x720.jpg"
+ },
+ {
+  "backend": "MSMF",
+  "istenen": "1920x1080/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 34.33,
+  "kare": 95,
+  "basarisiz_okuma": 0,
+  "fps": 15.7,
+  "gercek": "1920x1080",
+  "ort_parlaklik": 109.5,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmesiz\\kare_MSMF_1920x1080.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "640x480",
+  "acildi": true,
+  "ilk_kare_sn": 4.37,
+  "kare": 27,
+  "basarisiz_okuma": 0,
+  "fps": 4.5,
+  "gercek": "640x480",
+  "ort_parlaklik": 117.6,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmesiz\\kare_DSHOW_640x480.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "1280x720/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 6.97,
+  "kare": 9,
+  "basarisiz_okuma": 0,
+  "fps": 1.5,
+  "gercek": "1280x720",
+  "ort_parlaklik": 110.1,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmesiz\\kare_DSHOW_1280x720.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "1920x1080/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 7.09,
+  "kare": 8,
+  "basarisiz_okuma": 0,
+  "fps": 1.2,
+  "gercek": "1920x1080",
+  "ort_parlaklik": 0.0,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmesiz\\kare_DSHOW_1920x1080.jpg"
+ }
+]

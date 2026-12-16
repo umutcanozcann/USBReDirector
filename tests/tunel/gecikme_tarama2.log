@@ -1,0 +1,13 @@
+﻿[1/2] ek RTT 50 ms: istemci yeniden baslatiliyor
+[zero-copy] blok 1024 KB: 0.34 MB/s (95.4 sn, 32 MB) port=1 disk 23.64 sn, SHA esit=True
+Sonuc: D:\CODE\Claude\USBReDirector_r1\tests\adim0\okuma-20261017-205815.json
+
+[2/2] ek RTT 100 ms: istemci yeniden baslatiliyor
+[zero-copy] blok 1024 KB: 0.17 MB/s (183.0 sn, 32 MB) port=1 disk 51.2 sn, SHA esit=True
+Sonuc: D:\CODE\Claude\USBReDirector_r1\tests\adim0\okuma-20261017-210227.json
+
+
+OZET
+  50 ms  zero-copy      0.34 MB/s  SHA=True
+ 100 ms  zero-copy      0.17 MB/s  SHA=True
+Sonuc: D:\CODE\Claude\USBReDirector_r1\tests\tunel\gecikme-20261017-210227.json

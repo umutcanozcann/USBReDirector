@@ -1,0 +1,8 @@
+dinleniyor 3241 -> 3240 patlama= gecikme=200 tazele=False sof=False
+  10 sn  ISO yanit 0  EOF 0  yeniden yazilan paket 0  kaydirma son 0 ms en cok 0 ms
+  20 sn  ISO yanit 500  EOF 235  yeniden yazilan paket 0  kaydirma son 0 ms en cok 0 ms
+21 sn baglanti kapandi
+  30 sn  ISO yanit 1,126  EOF 533  yeniden yazilan paket 0  kaydirma son 0 ms en cok 0 ms
+  40 sn  ISO yanit 1,752  EOF 832  yeniden yazilan paket 0  kaydirma son 0 ms en cok 0 ms
+  50 sn  ISO yanit 2,377  EOF 1,130  yeniden yazilan paket 0  kaydirma son 0 ms en cok 0 ms
+52 sn baglanti kapandi

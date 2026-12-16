@@ -1,0 +1,13 @@
+# usbmon 1u - GET_DEVICE SONRASI (HopeBK WSL2 alici, usbipd-win 5.3.0 gonderen, dogrudan LAN, 2026-10-18 09:47)
+== mon_MJPG_640x480.txt
+  URB tamamlanan 993, paket/URB {32: 993}, ardisik tamamlanma araligi ms medyan 4.00 min 0.01 max 25.49
+  URB basina gelen bayt ort 32640 max 32640; ilk 5 paket:
+  paket durum {0: 4945, -18: 15, -32: 5}
+  paket uzunluk [(14, 4470), (12, 327), (1020, 22), (0, 15), (460, 4), (484, 4), (100, 3), (340, 3)]
+  ilk paket baslik bayt [('0ccc', 446), ('0ccd', 443), ('0c8d', 63), ('0c8c', 32), ('0ccf', 4)]
+== mon_YUYV_640x480.txt
+  URB tamamlanan 1010, paket/URB {32: 1010}, ardisik tamamlanma araligi ms medyan 4.00 min 0.01 max 12.14
+  URB basina gelen bayt ort 97920 max 97920; ilk 5 paket:
+  paket durum {0: 5035, -18: 15}
+  paket uzunluk [(14, 4245), (12, 227), (3060, 206), (2040, 133), (2572, 95), (2616, 15), (0, 15), (2660, 12)]
+  ilk paket baslik bayt [('0ccc', 424), ('0ccd', 424), ('0c8d', 91), ('0c8c', 67), ('0ccf', 3)]

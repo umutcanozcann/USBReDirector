@@ -1,0 +1,74 @@
+[
+ {
+  "backend": "MSMF",
+  "istenen": "640x480",
+  "acildi": true,
+  "ilk_kare_sn": 31.65,
+  "kare": 90,
+  "basarisiz_okuma": 0,
+  "fps": 15.0,
+  "gercek": "640x480",
+  "ort_parlaklik": 110.9,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmeli2\\kare_MSMF_640x480.jpg"
+ },
+ {
+  "backend": "MSMF",
+  "istenen": "1280x720/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 29.71,
+  "kare": 171,
+  "basarisiz_okuma": 0,
+  "fps": 28.3,
+  "gercek": "1280x720",
+  "ort_parlaklik": 110.5,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmeli2\\kare_MSMF_1280x720.jpg"
+ },
+ {
+  "backend": "MSMF",
+  "istenen": "1920x1080/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 30.39,
+  "kare": 150,
+  "basarisiz_okuma": 0,
+  "fps": 25.0,
+  "gercek": "1920x1080",
+  "ort_parlaklik": 111.2,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmeli2\\kare_MSMF_1920x1080.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "640x480",
+  "acildi": true,
+  "ilk_kare_sn": 2.99,
+  "kare": 180,
+  "basarisiz_okuma": 0,
+  "fps": 29.9,
+  "gercek": "640x480",
+  "ort_parlaklik": 110.7,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmeli2\\kare_DSHOW_640x480.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "1280x720/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 4.77,
+  "kare": 61,
+  "basarisiz_okuma": 0,
+  "fps": 10.1,
+  "gercek": "1280x720",
+  "ort_parlaklik": 109.4,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmeli2\\kare_DSHOW_1280x720.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "1920x1080/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 4.74,
+  "kare": 28,
+  "basarisiz_okuma": 0,
+  "fps": 4.6,
+  "gercek": "1920x1080",
+  "ort_parlaklik": 109.9,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf_duzeltmeli2\\kare_DSHOW_1920x1080.jpg"
+ }
+]

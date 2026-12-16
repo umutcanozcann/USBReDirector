@@ -1,0 +1,4 @@
+16:04:14 dinleniyor 3242 -> 3241, derinlik 64
+16:04:16 baglanti
+16:04:24 ISO playout ep 1: started (128 packets per request, 64 requests ahead, playout delay 300 ms)
+16:04:36 ISO playout ep 1: buffer ran empty again, playout delay raised to 375 ms

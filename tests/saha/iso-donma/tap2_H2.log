@@ -1,0 +1,12 @@
+dinleniyor 127.0.0.1:3243 -> 3242
+16:06:32 baglanti (pts-sil=False, gecikme=0.0, patlama=None)
+  10 sn  alici->gonderen 43,476 B  gonderen->alici 14,224 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  20 sn  alici->gonderen 1,359,530 B  gonderen->alici 51,568,332 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  30 sn  alici->gonderen 1,648,898 B  gonderen->alici 62,887,254 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  40 sn  alici->gonderen 1,987,090 B  gonderen->alici 75,516,630 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  50 sn  alici->gonderen 3,425,716 B  gonderen->alici 83,884,948 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  60 sn  alici->gonderen 4,735,716 B  gonderen->alici 86,314,948 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  70 sn  alici->gonderen 6,045,716 B  gonderen->alici 88,744,948 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  80 sn  alici->gonderen 6,184,553 B  gonderen->alici 89,060,328 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  90 sn  alici->gonderen 6,184,553 B  gonderen->alici 89,060,328 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+ 100 sn  alici->gonderen 6,184,553 B  gonderen->alici 89,060,328 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)

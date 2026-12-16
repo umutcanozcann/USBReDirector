@@ -1,0 +1,16 @@
+﻿[
+    {
+        "ek_rtt_ms":  50,
+        "mod":  "zero-copy",
+        "mb_s":  0.34,
+        "sha_esit":  "True",
+        "istemci_telemetri":  "{\"rol\":\"istemci\",\"zaman\":\"2026-10-17T20:58:15.5394963+03:00\",\"oturum\":0,\"oturum_toplam\":2,\"milas_to_torbali_bayt\":34774603,\"torbali_to_milas_bayt\":358345,\"milas_to_torbali_bps\":0,\"torbali_to_milas_bps\":0,\"gecikme_sapma_ms_ort\":0.05}"
+    },
+    {
+        "ek_rtt_ms":  100,
+        "mod":  "zero-copy",
+        "mb_s":  0.17,
+        "sha_esit":  "True",
+        "istemci_telemetri":  "{\"rol\":\"istemci\",\"zaman\":\"2026-10-17T21:02:26.8636016+03:00\",\"oturum\":0,\"oturum_toplam\":2,\"milas_to_torbali_bayt\":34768449,\"torbali_to_milas_bayt\":387019,\"milas_to_torbali_bps\":0,\"torbali_to_milas_bps\":0,\"gecikme_sapma_ms_ort\":0.06}"
+    }
+]

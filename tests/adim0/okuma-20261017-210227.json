@@ -1,0 +1,18 @@
+﻿{
+    "zaman":  "2026-10-17T21:02:27.1935746+03:00",
+    "remote":  "127.0.0.1",
+    "busid":  "4-2",
+    "dosya":  "okuma_32.bin",
+    "sonuclar":  [
+                     {
+                         "mod":  "zero-copy",
+                         "blok_kb":  1024,
+                         "mb_s":  0.17,
+                         "sn":  183.03,
+                         "bayt":  33554432,
+                         "disk_gorunme_sn":  51.2,
+                         "sha256":  "D132B7E3A0E19B0611F6764CD1084F3E5B233932F01D1C2757125CD99EDFA805",
+                         "sha256_esit":  true
+                     }
+                 ]
+}

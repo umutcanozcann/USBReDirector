@@ -1,0 +1,104 @@
+﻿{
+    "zaman":  "2026-10-17T20:06:55.0019967+03:00",
+    "remote":  "192.168.1.108",
+    "busid":  "2-1",
+    "receive_mode":  "zero-copy",
+    "test_mb":  256,
+    "adimlar":  [
+                    {
+                        "ad":  "ping",
+                        "zaman":  "2026-10-17T20:07:04.2690504+03:00",
+                        "veri":  {
+                                     "min_ms":  2,
+                                     "ort_ms":  2.5,
+                                     "max_ms":  3,
+                                     "yanit":  10
+                                 }
+                    },
+                    {
+                        "ad":  "tcp3240",
+                        "zaman":  "2026-10-17T20:07:09.5879006+03:00",
+                        "veri":  {
+                                     "basarili":  true
+                                 }
+                    },
+                    {
+                        "ad":  "list",
+                        "zaman":  "2026-10-17T20:07:09.6197939+03:00",
+                        "veri":  {
+                                     "cikti":  "Exportable USB devices\n======================\n    2-1    : unknown vendor : unknown product (23a9:ef18)\n           : USB\\VID_23A9\u0026PID_EF18\\E67CB24026B89754\n           : (Defined at Interface level) (00/00/00)\n           :  0 - Mass Storage/SCSI/Bulk-Only (08/06/50)\n",
+                                     "kod":  0
+                                 }
+                    },
+                    {
+                        "ad":  "baglama1",
+                        "zaman":  "2026-10-17T20:07:13.8181541+03:00",
+                        "veri":  {
+                                     "kod":  0,
+                                     "disk_gorunme_sn":  1.41,
+                                     "disk":  "H",
+                                     "attach_toplam_sn":  2.24,
+                                     "port":  1,
+                                     "diskdrive":  [
+                                                       "WD Elements 2667 USB Device | USBSTOR\\DISK\u0026VEN_WD\u0026PROD_ELEMENTS_2667\u0026REV_2007\\575836324439314B4C5A4E50\u00260 | OK",
+                                                       "ADATA SE800 SCSI Disk Device | SCSI\\DISK\u0026VEN_ADATA\u0026PROD_SE800\\7\u0026C77A397\u00260\u0026000000 | OK",
+                                                       "General UDisk USB Device | USBSTOR\\DISK\u0026VEN_GENERAL\u0026PROD_UDISK\u0026REV_5.00\\2504140623338792748319\u00260 | OK",
+                                                       "PNY CS3040 2TB SSD | SCSI\\DISK\u0026VEN_NVME\u0026PROD_PNY_CS3040_2TB_S\\5\u0026F81B0BF\u00260\u0026000000 | OK",
+                                                       "Teclast CoolFlash USB Device | USBSTOR\\DISK\u0026VEN_TECLAST\u0026PROD_COOLFLASH\u0026REV_1.00\\E67CB24026B89754\u00260 | OK"
+                                                   ],
+                                     "cikti":  "1"
+                                 }
+                    },
+                    {
+                        "ad":  "yazma",
+                        "zaman":  "2026-10-17T20:07:19.8787055+03:00",
+                        "veri":  {
+                                     "sha256":  "A2743C4A9715296055E29040DE13023DB08304D945333C5A1019571F9E077C26",
+                                     "mb":  256,
+                                     "mb_s":  42.83,
+                                     "sn":  5.98
+                                 }
+                    },
+                    {
+                        "ad":  "yeniden_baglama",
+                        "zaman":  "2026-10-17T20:07:23.9146284+03:00",
+                        "veri":  {
+                                     "port":  1,
+                                     "detach_kod":  0,
+                                     "ayrilma_sn":  0.07,
+                                     "disk":  "H",
+                                     "toplam_sn":  1.89,
+                                     "disk_gorunme_sn":  1.17,
+                                     "attach_kod":  0
+                                 }
+                    },
+                    {
+                        "ad":  "okuma",
+                        "zaman":  "2026-10-17T20:07:26.6811943+03:00",
+                        "veri":  {
+                                     "sha256_esit":  false,
+                                     "bayt":  14680064,
+                                     "sha256":  "BB7F33635A90656A59A534482E9DCD597BBAA5A2FF43760EAD14CC5890130B14",
+                                     "mb_s":  5.1,
+                                     "sn":  2.75
+                                 }
+                    },
+                    {
+                        "ad":  "test_dosyasi_silindi",
+                        "zaman":  "2026-10-17T20:07:26.8397210+03:00",
+                        "veri":  {
+                                     "dosya":  "H:\\usbredirector_test_b8d080d21153435796fdf62b2b82e406.bin"
+                                 }
+                    },
+                    {
+                        "ad":  "son_ayirma",
+                        "zaman":  "2026-10-17T20:07:26.8565738+03:00",
+                        "veri":  {
+                                     "cikti":  "port 1 is succesfully detached",
+                                     "kod":  0
+                                 }
+                    }
+                ],
+    "yonetici":  false,
+    "basarili":  false
+}

@@ -1,0 +1,16 @@
+dinleniyor 127.0.0.1:3241 -> 3240
+12:50:23 baglanti
+  10 sn  alici->gonderen 7,213 B  gonderen->alici 9,942 B
+  20 sn  alici->gonderen 746,716 B  gonderen->alici 21,389,458 B
+  30 sn  alici->gonderen 2,061,220 B  gonderen->alici 62,819,410 B
+  40 sn  alici->gonderen 3,378,802 B  gonderen->alici 105,420,572 B
+  50 sn  alici->gonderen 4,654,594 B  gonderen->alici 126,794,992 B
+  60 sn  alici->gonderen 5,964,594 B  gonderen->alici 129,224,992 B
+  70 sn  alici->gonderen 7,274,594 B  gonderen->alici 131,654,992 B
+  80 sn  alici->gonderen 8,584,594 B  gonderen->alici 134,084,992 B
+  90 sn  alici->gonderen 9,894,594 B  gonderen->alici 136,514,992 B
+12:51:58 baglanti
+12:51:58 baglanti kapandi
+ 100 sn  alici->gonderen 11,204,634 B  gonderen->alici 138,945,000 B
+ 110 sn  alici->gonderen 12,514,634 B  gonderen->alici 141,375,000 B
+ 120 sn  alici->gonderen 13,200,527 B  gonderen->alici 142,705,148 B

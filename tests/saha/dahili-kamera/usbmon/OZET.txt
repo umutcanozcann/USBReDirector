@@ -1,0 +1,80 @@
+# usbmon 1u ozeti (HopeBK WSL2 Linux alici, usbipd-win 5.3.0 gonderen, dogrudan LAN, 2026-10-18 09:1x)
+# Not: _5fps/_10fps/_15fps dosyalarinda S_PARM istendi ama kamera 30 fps'e dondu; yani hepsi 30 fps olcumudur.
+== mon_MJPG_1280x720_5fps.txt
+  URB tamamlanan 165, paket/URB {32: 165}, ardisik tamamlanma araligi ms medyan 31.98 min 1.62 max 48.81
+  URB basina gelen bayt ort 86016 max 86016; ilk 5 paket:
+  paket durum {0: 800, -18: 20, -32: 5}
+  paket uzunluk [(14, 775), (12, 20), (0, 20), (2688, 9), (2004, 1), ('URB_toplam_86016', 0)]
+  ilk paket baslik bayt [('0ccd', 64), ('0ccc', 63), ('0ccf', 16), ('0cce', 16), ('0c8d', 4)]
+== mon_MJPG_160x120.txt
+  URB tamamlanan 135, paket/URB {32: 135}, ardisik tamamlanma araligi ms medyan 32.02 min 1.46 max 49.23
+  URB basina gelen bayt ort 16384 max 16384; ilk 5 paket:
+  paket durum {0: 650, -18: 25}
+  paket uzunluk [(512, 269), (12, 224), (0, 25), (152, 9), (236, 5), (44, 4), (76, 4), (428, 4)]
+  ilk paket baslik bayt [('0c8d', 65), ('0c8c', 62), ('0c8e', 5), ('0c8f', 3)]
+== mon_MJPG_176x144.txt
+  URB tamamlanan 135, paket/URB {32: 135}, ardisik tamamlanma araligi ms medyan 32.02 min 1.77 max 46.53
+  URB basina gelen bayt ort 16384 max 16384; ilk 5 paket:
+  paket durum {0: 650, -18: 25}
+  paket uzunluk [(512, 346), (12, 159), (0, 25), (20, 7), (152, 5), (220, 5), (236, 5), (460, 4)]
+  ilk paket baslik bayt [('0c8d', 65), ('0c8c', 63), ('0c8e', 4), ('0c8f', 3)]
+== mon_MJPG_320x240.txt
+  URB tamamlanan 135, paket/URB {32: 135}, ardisik tamamlanma araligi ms medyan 31.98 min 2.06 max 45.59
+  URB basina gelen bayt ort 16384 max 16384; ilk 5 paket:
+  paket durum {0: 650, -18: 25}
+  paket uzunluk [(14, 605), (0, 25), (512, 23), (12, 21), (368, 1), ('URB_toplam_16384', 0)]
+  ilk paket baslik bayt [('0ccd', 51), ('0ccc', 50), ('0cce', 13), ('0ccf', 12), ('0c8d', 6)]
+== mon_MJPG_640x480.txt
+  URB tamamlanan 135, paket/URB {32: 135}, ardisik tamamlanma araligi ms medyan 31.98 min 1.56 max 51.39
+  URB basina gelen bayt ort 32640 max 32640; ilk 5 paket:
+  paket durum {0: 650, -18: 25}
+  paket uzunluk [(14, 625), (0, 25), (12, 20), (1020, 5), ('URB_toplam_32640', 0)]
+  ilk paket baslik bayt [('0ccc', 53), ('0ccd', 51), ('0cce', 13), ('0ccf', 13), ('0c8c', 4)]
+== mon_MJPG_640x480_15fps.txt
+  URB tamamlanan 165, paket/URB {32: 165}, ardisik tamamlanma araligi ms medyan 31.96 min 1.88 max 53.06
+  URB basina gelen bayt ort 32640 max 32640; ilk 5 paket:
+  paket durum {0: 800, -18: 20, -32: 5}
+  paket uzunluk [(14, 775), (12, 20), (0, 20), (1020, 9), (556, 1), ('URB_toplam_32640', 0)]
+  ilk paket baslik bayt [('0ccc', 64), ('0ccd', 63), ('0cce', 16), ('0ccf', 16), ('0c8c', 4)]
+== mon_MJPG_640x480_5fps.txt
+  URB tamamlanan 165, paket/URB {32: 165}, ardisik tamamlanma araligi ms medyan 32.03 min 1.83 max 53.65
+  URB basina gelen bayt ort 32640 max 32640; ilk 5 paket:
+  paket durum {0: 800, -18: 20, -32: 5}
+  paket uzunluk [(14, 775), (12, 20), (0, 20), (1020, 9), (580, 1), ('URB_toplam_32640', 0)]
+  ilk paket baslik bayt [('0ccd', 64), ('0ccc', 63), ('0ccf', 16), ('0cce', 16), ('0c8d', 4)]
+== mon_YUYV_160x120.txt
+  URB tamamlanan 135, paket/URB {32: 135}, ardisik tamamlanma araligi ms medyan 31.98 min 1.85 max 54.23
+  URB basina gelen bayt ort 16384 max 16384; ilk 5 paket:
+  paket durum {0: 650, -18: 25}
+  paket uzunluk [(14, 620), (0, 25), (12, 20), (512, 10), ('URB_toplam_16384', 0)]
+  ilk paket baslik bayt [('0ccc', 53), ('0ccd', 51), ('0ccf', 12), ('0cce', 11), ('0c8d', 5)]
+== mon_YUYV_160x120_10fps.txt
+  URB tamamlanan 165, paket/URB {32: 165}, ardisik tamamlanma araligi ms medyan 32.02 min 0.46 max 44.19
+  URB basina gelen bayt ort 16384 max 16384; ilk 5 paket:
+  paket durum {0: 800, -18: 20, -32: 5}
+  paket uzunluk [(14, 770), (12, 20), (0, 20), (512, 15), ('URB_toplam_16384', 0)]
+  ilk paket baslik bayt [('0ccd', 64), ('0ccc', 63), ('0cce', 14), ('0ccf', 14), ('0c8c', 6)]
+== mon_YUYV_160x120_5fps.txt
+  URB tamamlanan 165, paket/URB {32: 165}, ardisik tamamlanma araligi ms medyan 31.95 min 0.46 max 55.06
+  URB basina gelen bayt ort 16384 max 16384; ilk 5 paket:
+  paket durum {0: 800, -18: 20, -32: 5}
+  paket uzunluk [(14, 770), (12, 20), (0, 20), (512, 15), ('URB_toplam_16384', 0)]
+  ilk paket baslik bayt [('0ccd', 65), ('0ccc', 65), ('0cce', 14), ('0ccf', 14), ('0c8c', 4)]
+== mon_YUYV_320x240_5fps.txt
+  URB tamamlanan 165, paket/URB {32: 165}, ardisik tamamlanma araligi ms medyan 31.99 min 0.64 max 49.26
+  URB basina gelen bayt ort 32640 max 32640; ilk 5 paket:
+  paket durum {0: 800, -18: 20, -32: 5}
+  paket uzunluk [(14, 775), (12, 20), (0, 20), (1020, 10), ('URB_toplam_32640', 0)]
+  ilk paket baslik bayt [('0ccc', 64), ('0ccd', 63), ('0cce', 16), ('0ccf', 16), ('0c8c', 4)]
+== mon_YUYV_640x480.txt
+  URB tamamlanan 135, paket/URB {32: 135}, ardisik tamamlanma araligi ms medyan 31.99 min 1.63 max 54.77
+  URB basina gelen bayt ort 97920 max 97920; ilk 5 paket:
+  paket durum {0: 650, -18: 25}
+  paket uzunluk [(14, 630), (0, 25), (12, 20), ('URB_toplam_97920', 0)]
+  ilk paket baslik bayt [('0ccc', 53), ('0ccd', 51), ('0ccf', 14), ('0cce', 13), ('0c8d', 4)]
+== mon_YUYV_640x480_5fps.txt
+  URB tamamlanan 165, paket/URB {32: 165}, ardisik tamamlanma araligi ms medyan 32.03 min 1.79 max 48.76
+  URB basina gelen bayt ort 97920 max 97920; ilk 5 paket:
+  paket durum {0: 800, -18: 20, -32: 5}
+  paket uzunluk [(14, 780), (12, 20), (0, 20), (3060, 5), ('URB_toplam_97920', 0)]
+  ilk paket baslik bayt [('0ccd', 64), ('0ccc', 63), ('0cce', 17), ('0ccf', 16), ('0c8c', 4)]

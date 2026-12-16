@@ -1,0 +1,24 @@
+06:49:56.238 tünel dinleniyor 0.0.0.0:47241; yerel usbip için 127.0.0.1:2222
+06:49:56.276 sunucu sertifika parmak izi B25BD1402A1296B062B4F82BE34E7D11F053BB7BABECA645D13A1CF6106A7F64
+06:49:59.609 upnp: eşleme açık: 193.192.114.127:47241/TCP -> 192.168.1.173:47241 (kira 3600 sn)
+06:50:16.863 Milas istemcisi bağlandı: 'milas-ssh' 193.192.114.127:12349 (Tls13, TLS_AES_256_GCM_SHA384)
+06:50:29.061 oturum 1 açıldı (milas-ssh)
+06:50:29.246 oturum 1 kapandı
+06:50:29.662 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0, RTT son 5.1 / ort 7.3 ms
+06:52:36.390 Milas istemcisi bağlandı: 'milas-ssh' 31.142.16.75:5578 (Tls13, TLS_AES_256_GCM_SHA384)
+06:53:31.775 oturum 2 açıldı (milas-ssh)
+06:53:32.537 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 160.8 / ort 54 ms
+06:53:33.676 oturum 2 kapandı
+06:58:36.691 oturum 3 açıldı (milas-ssh)
+06:58:37.599 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 41.9 / ort 90.8 ms
+06:58:37.721 oturum 3 kapandı
+06:59:35.251 oturum 4 açıldı (milas-ssh)
+06:59:36.192 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 47.6 / ort 96.1 ms
+06:59:36.566 oturum 4 kapandı
+07:03:02.626 oturum 5 açıldı (milas-ssh)
+07:03:02.675 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 74.5 / ort 165.9 ms
+07:03:03.790 oturum 5 kapandı
+07:03:22.235 oturum 6 açıldı (milas-ssh)
+07:03:22.884 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 41.8 / ort 163 ms
+07:03:23.121 oturum 6 kapandı
+07:03:26.361 Milas istemcisi ayrıldı: 'milas-ssh'

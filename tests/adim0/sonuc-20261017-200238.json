@@ -1,0 +1,35 @@
+﻿{
+    "zaman":  "2026-10-17T20:02:38.8556440+03:00",
+    "remote":  "192.168.1.108",
+    "busid":  "",
+    "receive_mode":  "zero-copy",
+    "test_mb":  256,
+    "adimlar":  [
+                    {
+                        "ad":  "ping",
+                        "zaman":  "2026-10-17T20:02:48.1188392+03:00",
+                        "veri":  {
+                                     "min_ms":  2,
+                                     "ort_ms":  3.9,
+                                     "max_ms":  9,
+                                     "yanit":  10
+                                 }
+                    },
+                    {
+                        "ad":  "tcp3240",
+                        "zaman":  "2026-10-17T20:02:53.3166027+03:00",
+                        "veri":  {
+                                     "basarili":  true
+                                 }
+                    },
+                    {
+                        "ad":  "list",
+                        "zaman":  "2026-10-17T20:02:53.3393404+03:00",
+                        "veri":  {
+                                     "cikti":  "error: An attempt was made to access a socket in a way forbidden by its access permissions. ",
+                                     "kod":  1
+                                 }
+                    }
+                ],
+    "yonetici":  false
+}

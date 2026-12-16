@@ -1,0 +1,22 @@
+[
+ {
+  "istenen": "640x480",
+  "ilk_kare_sn": 28.3,
+  "kare": 101,
+  "basarisiz": 0,
+  "fps": 5.9,
+  "en_uzun_bosluk_ms": 6170,
+  "gercek": "640x480",
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_internet_duzeltmeli\\saha_640x480.jpg"
+ },
+ {
+  "istenen": "1920x1080/MJPG",
+  "ilk_kare_sn": 28.1,
+  "kare": 168,
+  "basarisiz": 0,
+  "fps": 9.1,
+  "en_uzun_bosluk_ms": 7696,
+  "gercek": "1920x1080",
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_internet_duzeltmeli\\saha_1920x1080.jpg"
+ }
+]

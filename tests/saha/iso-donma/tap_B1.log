@@ -1,0 +1,16 @@
+dinleniyor 127.0.0.1:3241 -> 3240
+14:09:35 baglanti (pts-sil=True)
+  10 sn  alici->gonderen 5,234 B  gonderen->alici 7,854 B  pts silinen paket 0
+  20 sn  alici->gonderen 73,119 B  gonderen->alici 459,104 B  pts silinen paket 1,920
+  30 sn  alici->gonderen 140,383 B  gonderen->alici 2,158,646 B  pts silinen paket 5,774
+  40 sn  alici->gonderen 446,909 B  gonderen->alici 10,918,004 B  pts silinen paket 23,396
+  50 sn  alici->gonderen 564,535 B  gonderen->alici 14,442,908 B  pts silinen paket 30,038
+  60 sn  alici->gonderen 750,107 B  gonderen->alici 20,467,906 B  pts silinen paket 41,821
+  70 sn  alici->gonderen 1,005,586 B  gonderen->alici 26,131,930 B  pts silinen paket 54,363
+  80 sn  alici->gonderen 1,032,978 B  gonderen->alici 26,877,118 B  pts silinen paket 55,930
+  90 sn  alici->gonderen 1,194,716 B  gonderen->alici 31,110,677 B  pts silinen paket 64,826
+ 100 sn  alici->gonderen 1,834,892 B  gonderen->alici 48,758,160 B  pts silinen paket 103,241
+ 110 sn  alici->gonderen 1,936,106 B  gonderen->alici 52,448,318 B  pts silinen paket 110,852
+ 120 sn  alici->gonderen 1,936,106 B  gonderen->alici 52,448,318 B  pts silinen paket 110,852
+ 130 sn  alici->gonderen 1,936,106 B  gonderen->alici 52,448,318 B  pts silinen paket 110,852
+ 140 sn  alici->gonderen 1,936,106 B  gonderen->alici 52,448,318 B  pts silinen paket 110,852

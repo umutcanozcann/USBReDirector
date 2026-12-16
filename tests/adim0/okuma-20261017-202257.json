@@ -1,0 +1,48 @@
+﻿{
+    "zaman":  "2026-10-17T20:22:57.8319453+03:00",
+    "remote":  "192.168.1.108",
+    "busid":  "2-1",
+    "dosya":  "okuma_test.bin",
+    "sonuclar":  [
+                     {
+                         "mod":  "low-latency",
+                         "blok_kb":  64,
+                         "mb_s":  4.41,
+                         "sn":  29.01,
+                         "bayt":  134217728,
+                         "disk_gorunme_sn":  1.79,
+                         "sha256":  "AEF0688921BE1D0E5A954E333739995522E905B5274C8043BE232E3EF4904868",
+                         "sha256_esit":  true
+                     },
+                     {
+                         "mod":  "low-latency",
+                         "blok_kb":  1024,
+                         "mb_s":  4.39,
+                         "sn":  29.17,
+                         "bayt":  134217728,
+                         "disk_gorunme_sn":  1.79,
+                         "sha256":  "AEF0688921BE1D0E5A954E333739995522E905B5274C8043BE232E3EF4904868",
+                         "sha256_esit":  true
+                     },
+                     {
+                         "mod":  "zero-copy",
+                         "blok_kb":  64,
+                         "mb_s":  3.81,
+                         "sn":  33.56,
+                         "bayt":  134217728,
+                         "disk_gorunme_sn":  2.02,
+                         "sha256":  "AEF0688921BE1D0E5A954E333739995522E905B5274C8043BE232E3EF4904868",
+                         "sha256_esit":  true
+                     },
+                     {
+                         "mod":  "zero-copy",
+                         "blok_kb":  1024,
+                         "mb_s":  4.44,
+                         "sn":  28.82,
+                         "bayt":  134217728,
+                         "disk_gorunme_sn":  2.02,
+                         "sha256":  "AEF0688921BE1D0E5A954E333739995522E905B5274C8043BE232E3EF4904868",
+                         "sha256_esit":  true
+                     }
+                 ]
+}

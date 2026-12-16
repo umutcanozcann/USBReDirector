@@ -1,0 +1,41 @@
+diff --git a/Usbipd/Interop/VBoxUsb.cs b/Usbipd/Interop/VBoxUsb.cs
+index 1d6137c..9bfc6a0 100644
+--- a/Usbipd/Interop/VBoxUsb.cs
++++ b/Usbipd/Interop/VBoxUsb.cs
+@@ -19,6 +19,14 @@ static class VBoxUsb
+         public readonly bool Claimed => fClaimed != 0;
+     }
+ 
++    /// <summary>VBoxUsb: usblib-win.h: USBSUP_GETDEV</summary>
++    [StructLayout(LayoutKind.Sequential)]
++    internal readonly struct UsbSupGetDev
++    {
++        /// <summary>Unused by usbipd-win.</summary>
++        readonly nint hDevice;
++    }
++
+     /// <summary>VBoxUsb: usblib-win.h</summary>
+     public static readonly Guid GUID_CLASS_VBOXUSB = new(0x873fdf, 0xCAFE, 0x80EE, 0xaa, 0x5e, 0x0, 0xc0, 0x4f, 0xb1, 0x72, 0xb);
+ 
+diff --git a/Usbipd/VBoxUsb.cs b/Usbipd/VBoxUsb.cs
+index 23f6e8e..3b19484 100644
+--- a/Usbipd/VBoxUsb.cs
++++ b/Usbipd/VBoxUsb.cs
+@@ -40,6 +40,17 @@ static class VBoxUsb
+                     throw new ProtocolViolationException("could not claim");
+                 }
+             }
++            {
++                // VBoxUSB queries whether the device is high-speed only while handling GET_DEVICE.
++                // Without this, isochronous transfers of USB 2.0 high-speed devices are scheduled as
++                // if the device were full-speed (one URB per numIsoPkts frames instead of one URB per
++                // frame), which limits isochronous throughput to 1/8 with our 8-packet URBs. See VBoxUsbRt.cpp:
++                // vboxUsbRtDispatchGetDevice() and the ISO scheduling in vboxUsbRtUrbSend().
++                // VirtualBox itself issues GET_DEVICE while enumerating devices (VBoxUsbLib-win.cpp).
++                var output = new byte[Unsafe.SizeOf<UsbSupGetDev>()];
++                // NOTE: input is not actually used by the driver, but it needs to be present and have the same length as the output.
++                _ = await file.IoControlAsync(SUPUSB_IOCTL.GET_DEVICE, output, output);
++            }
+ 
+             try
+             {

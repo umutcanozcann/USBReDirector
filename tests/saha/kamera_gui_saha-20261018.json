@@ -1,0 +1,22 @@
+[
+ {
+  "istenen": "640x480",
+  "ilk_kare_sn": 29.1,
+  "kare": 97,
+  "basarisiz": 0,
+  "fps": 6.5,
+  "en_uzun_bosluk_ms": 5771,
+  "gercek": "640x480",
+  "kare_dosya": "C:\\Users\\hopeh\\AppData\\Local\\Temp\\claude\\D--CODE-Claude-USBReDirector-r1\\39075b8d-d6ef-40cb-8b79-7744c00aee36\\scratchpad\\kamera_gui_saha\\saha_640x480.jpg"
+ },
+ {
+  "istenen": "1920x1080/MJPG",
+  "ilk_kare_sn": 40.8,
+  "kare": 163,
+  "basarisiz": 0,
+  "fps": 10.8,
+  "en_uzun_bosluk_ms": 4196,
+  "gercek": "1920x1080",
+  "kare_dosya": "C:\\Users\\hopeh\\AppData\\Local\\Temp\\claude\\D--CODE-Claude-USBReDirector-r1\\39075b8d-d6ef-40cb-8b79-7744c00aee36\\scratchpad\\kamera_gui_saha\\saha_1920x1080.jpg"
+ }
+]

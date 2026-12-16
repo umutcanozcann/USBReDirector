@@ -1,0 +1,151 @@
+20:41:20.834 tünel dinleniyor 0.0.0.0:47240; yerel usbip için 127.0.0.1:3240
+20:41:20.858 sunucu sertifika parmak izi B25BD1402A1296B062B4F82BE34E7D11F053BB7BABECA645D13A1CF6106A7F64
+20:42:21.399 Milas istemcisi bağlandı: 'milas-laptop' 192.168.1.108:1680 (Tls13, TLS_AES_256_GCM_SHA384)
+20:43:08.830 oturum 1 açıldı (milas-laptop)
+20:43:08.863 oturum 1 kapandı
+20:43:09.712 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0
+20:43:09.744 oturum 2 açıldı (milas-laptop)
+20:43:14.762 hız Milas→Torbalı 4.32 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1
+20:43:19.184 oturum 2 kapandı
+20:43:19.808 hız Milas→Torbalı 2.02 MB/s, Torbalı→Milas 0.01 MB/s, oturum 0
+20:43:22.268 oturum 3 açıldı (milas-laptop)
+20:43:23.370 oturum 3 kapandı
+20:43:53.406 oturum 4 açıldı (milas-laptop)
+20:43:54.014 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:43:54.421 oturum 4 kapandı
+20:44:23.275 Milas istemcisi ayrıldı: 'milas-laptop'
+20:44:23.524 Milas istemcisi bağlandı: 'milas-laptop' 192.168.1.108:1746 (Tls13, TLS_AES_256_GCM_SHA384)
+20:44:24.450 oturum 5 açıldı (milas-laptop)
+20:44:25.219 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:44:28.952 oturum 5 kapandı
+20:44:29.488 oturum 6 açıldı (milas-laptop)
+20:44:29.530 oturum 6 kapandı
+20:44:29.651 oturum 7 açıldı (milas-laptop)
+20:44:30.246 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:44:35.255 hız Milas→Torbalı 0.01 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:44:40.280 hız Milas→Torbalı 0.61 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:44:45.302 hız Milas→Torbalı 0.72 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:44:50.336 hız Milas→Torbalı 0.83 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1
+20:44:55.377 hız Milas→Torbalı 0.78 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1
+20:44:58.982 oturum 8 açıldı (milas-laptop)
+20:44:59.010 oturum 8 kapandı
+20:45:00.423 hız Milas→Torbalı 0.78 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1
+20:45:05.456 hız Milas→Torbalı 0.88 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:45:10.489 hız Milas→Torbalı 0.79 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:45:15.523 hız Milas→Torbalı 0.79 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:45:20.544 hız Milas→Torbalı 0.79 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:45:21.688 oturum 7 kapandı
+20:45:24.763 oturum 9 açıldı (milas-laptop)
+20:45:24.795 oturum 9 kapandı
+20:45:25.575 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0
+20:46:25.800 Milas istemcisi ayrıldı: 'milas-laptop'
+20:46:25.999 Milas istemcisi bağlandı: 'milas-laptop' 192.168.1.108:1798 (Tls13, TLS_AES_256_GCM_SHA384)
+20:46:31.966 oturum 10 açıldı (milas-laptop)
+20:46:32.048 oturum 10 kapandı
+20:46:32.051 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0
+20:46:32.139 oturum 11 açıldı (milas-laptop)
+20:46:42.361 oturum 11 kapandı
+20:46:43.108 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0
+20:47:32.316 oturum 12 açıldı (milas-laptop)
+20:47:32.513 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:47:42.571 oturum 12 kapandı
+20:47:42.594 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0
+20:48:33.271 Milas istemcisi ayrıldı: 'milas-laptop'
+20:48:33.532 Milas istemcisi bağlandı: 'milas-laptop' 192.168.1.108:1174 (Tls13, TLS_AES_256_GCM_SHA384)
+20:48:39.486 oturum 13 açıldı (milas-laptop)
+20:48:39.611 oturum 13 kapandı
+20:48:39.699 oturum 14 açıldı (milas-laptop)
+20:48:39.996 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:48:49.993 oturum 14 kapandı
+20:48:50.071 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0
+20:49:40.000 oturum 15 açıldı (milas-laptop)
+20:49:40.443 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:49:50.285 oturum 15 kapandı
+20:49:50.492 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0
+20:50:40.932 Milas istemcisi ayrıldı: 'milas-laptop'
+20:50:41.163 Milas istemcisi bağlandı: 'milas-laptop' 192.168.1.108:13513 (Tls13, TLS_AES_256_GCM_SHA384)
+20:55:59.379 Milas istemcisi ayrıldı: 'milas-laptop'
+20:55:59.631 Milas istemcisi bağlandı: 'milas-laptop' 192.168.1.108:13601 (Tls13, TLS_AES_256_GCM_SHA384)
+20:56:05.607 oturum 16 açıldı (milas-laptop)
+20:56:05.683 oturum 16 kapandı
+20:56:06.160 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0
+20:56:06.587 oturum 17 açıldı (milas-laptop)
+20:56:11.196 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:56:16.221 hız Milas→Torbalı 0.01 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:56:21.251 hız Milas→Torbalı 0.03 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:56:26.279 hız Milas→Torbalı 0.01 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1
+20:56:31.313 hız Milas→Torbalı 0.33 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:56:36.336 hız Milas→Torbalı 0.33 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:56:41.370 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:56:46.401 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:56:51.434 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:56:56.469 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:57:01.492 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.03 MB/s, oturum 1
+20:57:06.521 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:57:11.563 hız Milas→Torbalı 0.41 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:57:16.589 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:57:21.634 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1
+20:57:26.669 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:57:31.707 hız Milas→Torbalı 0.46 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:57:36.738 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1
+20:57:41.763 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:57:46.802 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:57:51.840 hız Milas→Torbalı 0.36 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:57:56.872 hız Milas→Torbalı 0.33 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:58:01.919 hız Milas→Torbalı 0.45 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:58:05.573 oturum 17 kapandı
+20:58:16.501 Milas istemcisi ayrıldı: 'milas-laptop'
+20:58:16.834 Milas istemcisi bağlandı: 'milas-laptop' 192.168.1.108:13648 (Tls13, TLS_AES_256_GCM_SHA384)
+20:58:22.756 oturum 18 açıldı (milas-laptop)
+20:58:22.885 oturum 18 kapandı
+20:58:22.970 oturum 19 açıldı (milas-laptop)
+20:58:23.140 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:58:28.192 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:58:33.231 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:58:38.293 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:58:43.352 hız Milas→Torbalı 0.01 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:58:48.404 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:58:53.434 hız Milas→Torbalı 0.01 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:58:58.475 hız Milas→Torbalı 0.01 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:03.515 hız Milas→Torbalı 0.04 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:08.561 hız Milas→Torbalı 0.13 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:13.616 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:18.682 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:23.733 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:28.796 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:33.852 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:38.904 hız Milas→Torbalı 0.13 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:43.954 hız Milas→Torbalı 0.07 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:48.993 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:54.014 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+20:59:59.053 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:04.083 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:09.127 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:14.167 hız Milas→Torbalı 0.07 MB/s, Torbalı→Milas 0.04 MB/s, oturum 1
+21:00:19.217 hız Milas→Torbalı 0.13 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:24.261 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:29.313 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:34.358 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:39.410 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:44.466 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:49.520 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:54.575 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:00:59.631 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:04.693 hız Milas→Torbalı 0.13 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:09.740 hız Milas→Torbalı 0.08 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:14.764 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:19.797 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:24.822 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:29.859 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:34.894 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:39.944 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:44.997 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:50.055 hız Milas→Torbalı 0.10 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:01:55.113 hız Milas→Torbalı 0.13 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:02:00.144 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:02:05.177 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:02:10.203 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:02:15.233 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1
+21:02:17.179 oturum 19 kapandı
+21:02:28.083 Milas istemcisi ayrıldı: 'milas-laptop'
+21:02:28.328 Milas istemcisi bağlandı: 'milas-laptop' 192.168.1.108:8641 (Tls13, TLS_AES_256_GCM_SHA384)

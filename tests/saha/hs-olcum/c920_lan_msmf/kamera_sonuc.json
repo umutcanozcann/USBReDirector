@@ -1,0 +1,74 @@
+[
+ {
+  "backend": "MSMF",
+  "istenen": "640x480",
+  "acildi": true,
+  "ilk_kare_sn": 27.43,
+  "kare": 91,
+  "basarisiz_okuma": 0,
+  "fps": 15.0,
+  "gercek": "640x480",
+  "ort_parlaklik": 109.2,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf\\kare_MSMF_640x480.jpg"
+ },
+ {
+  "backend": "MSMF",
+  "istenen": "1280x720/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 28.23,
+  "kare": 168,
+  "basarisiz_okuma": 0,
+  "fps": 27.9,
+  "gercek": "1280x720",
+  "ort_parlaklik": 110.4,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf\\kare_MSMF_1280x720.jpg"
+ },
+ {
+  "backend": "MSMF",
+  "istenen": "1920x1080/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 27.52,
+  "kare": 153,
+  "basarisiz_okuma": 0,
+  "fps": 25.3,
+  "gercek": "1920x1080",
+  "ort_parlaklik": 110.8,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf\\kare_MSMF_1920x1080.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "640x480",
+  "acildi": true,
+  "ilk_kare_sn": 2.67,
+  "kare": 177,
+  "basarisiz_okuma": 0,
+  "fps": 29.1,
+  "gercek": "640x480",
+  "ort_parlaklik": 112.3,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf\\kare_DSHOW_640x480.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "1280x720/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 4.22,
+  "kare": 60,
+  "basarisiz_okuma": 0,
+  "fps": 10.0,
+  "gercek": "1280x720",
+  "ort_parlaklik": 86.2,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf\\kare_DSHOW_1280x720.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "1920x1080/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 4.34,
+  "kare": 26,
+  "basarisiz_okuma": 0,
+  "fps": 4.3,
+  "gercek": "1920x1080",
+  "ort_parlaklik": 115.0,
+  "kare_dosya": "D:\\CODE\\Claude\\USBReDirector_r1\\tests\\saha\\hs-olcum\\c920_lan_msmf\\kare_DSHOW_1920x1080.jpg"
+ }
+]

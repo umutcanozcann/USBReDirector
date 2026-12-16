@@ -1,0 +1,25 @@
+                ULONG iFrame, iStartFrame;
+                VBoxUsbToolCurrentFrame(pDevExt->pLowerDO, pIrp, &iFrame);
+                iFrame += 2;
+                iStartFrame = pPipeInfo->NextScheduledFrame;
+                if ((iFrame < iStartFrame) || (iStartFrame > iFrame + 512))
+                    iFrame = iStartFrame;
+                /* For full-speed devices, there must be one transfer per frame (Windows USB
+                 * stack requirement), but URBs can contain multiple packets. For high-speed or
+                 * faster transfers, we expect one URB per frame, regardless of the interval.
+                 */
+                if (pDevExt->Rt.devdescr->bcdUSB < 0x300 && !pDevExt->Rt.fIsHighSpeed)
+                    pPipeInfo->NextScheduledFrame = iFrame + pUrbInfo->numIsoPkts;
+                else
+                    pPipeInfo->NextScheduledFrame = iFrame + 1;
+                pUrb->UrbIsochronousTransfer.StartFrame = iFrame;
+        // VBoxUSB only excepts up to 8 iso packets per ioctl, so we may have to split
+        // the request into multiple ioctls.
+        List<Task> ioctls = [];
+
+        // Input or output, single or multiple URBs, exceptions or not, this buffer must be locked until after all ioctls have completed.
+        var gcHandle = GCHandle.Alloc(buf, GCHandleType.Pinned);
+        try
+        {
+            // Now queue as many ioctls as required, each ioctl covering as many iso packets as will fit:
+            // up to 8 ISO packets per URB, or less if the offset does not fit into an ushort anymore.

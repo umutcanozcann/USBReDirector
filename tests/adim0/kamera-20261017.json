@@ -1,0 +1,74 @@
+[
+ {
+  "backend": "MSMF",
+  "istenen": "640x480",
+  "acildi": true,
+  "ilk_kare_sn": 27.32,
+  "kare": 73,
+  "basarisiz_okuma": 0,
+  "fps": 12.1,
+  "gercek": "640x480",
+  "ort_parlaklik": 137.1,
+  "kare_dosya": "C:/Users/hopeh/AppData/Local/Temp/claude/D--CODE-Claude-USBReDirector-r1/39075b8d-d6ef-40cb-8b79-7744c00aee36/scratchpad/kamera\\kare_MSMF_640x480.jpg"
+ },
+ {
+  "backend": "MSMF",
+  "istenen": "1280x720/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 27.79,
+  "kare": 68,
+  "basarisiz_okuma": 0,
+  "fps": 11.2,
+  "gercek": "1280x720",
+  "ort_parlaklik": 136.9,
+  "kare_dosya": "C:/Users/hopeh/AppData/Local/Temp/claude/D--CODE-Claude-USBReDirector-r1/39075b8d-d6ef-40cb-8b79-7744c00aee36/scratchpad/kamera\\kare_MSMF_1280x720.jpg"
+ },
+ {
+  "backend": "MSMF",
+  "istenen": "1920x1080/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 28.88,
+  "kare": 88,
+  "basarisiz_okuma": 0,
+  "fps": 14.6,
+  "gercek": "1920x1080",
+  "ort_parlaklik": 133.7,
+  "kare_dosya": "C:/Users/hopeh/AppData/Local/Temp/claude/D--CODE-Claude-USBReDirector-r1/39075b8d-d6ef-40cb-8b79-7744c00aee36/scratchpad/kamera\\kare_MSMF_1920x1080.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "640x480",
+  "acildi": true,
+  "ilk_kare_sn": 4.34,
+  "kare": 27,
+  "basarisiz_okuma": 0,
+  "fps": 4.5,
+  "gercek": "640x480",
+  "ort_parlaklik": 138.4,
+  "kare_dosya": "C:/Users/hopeh/AppData/Local/Temp/claude/D--CODE-Claude-USBReDirector-r1/39075b8d-d6ef-40cb-8b79-7744c00aee36/scratchpad/kamera\\kare_DSHOW_640x480.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "1280x720/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 6.91,
+  "kare": 8,
+  "basarisiz_okuma": 0,
+  "fps": 1.3,
+  "gercek": "1280x720",
+  "ort_parlaklik": 140.8,
+  "kare_dosya": "C:/Users/hopeh/AppData/Local/Temp/claude/D--CODE-Claude-USBReDirector-r1/39075b8d-d6ef-40cb-8b79-7744c00aee36/scratchpad/kamera\\kare_DSHOW_1280x720.jpg"
+ },
+ {
+  "backend": "DSHOW",
+  "istenen": "1920x1080/MJPG",
+  "acildi": true,
+  "ilk_kare_sn": 6.92,
+  "kare": 8,
+  "basarisiz_okuma": 0,
+  "fps": 1.2,
+  "gercek": "1920x1080",
+  "ort_parlaklik": 0.0,
+  "kare_dosya": "C:/Users/hopeh/AppData/Local/Temp/claude/D--CODE-Claude-USBReDirector-r1/39075b8d-d6ef-40cb-8b79-7744c00aee36/scratchpad/kamera\\kare_DSHOW_1920x1080.jpg"
+ }
+]

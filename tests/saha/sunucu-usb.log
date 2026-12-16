@@ -1,0 +1,75 @@
+06:49:56.273 tünel dinleniyor 0.0.0.0:47240; yerel usbip için 127.0.0.1:3240
+06:49:56.281 sunucu sertifika parmak izi B25BD1402A1296B062B4F82BE34E7D11F053BB7BABECA645D13A1CF6106A7F64
+06:49:59.803 upnp: eşleme açık: 193.192.114.127:47240/TCP -> 192.168.1.173:47240 (kira 3600 sn)
+06:50:00.299 Milas istemcisi bağlandı: 'milas-laptop' 192.168.1.108:12334 (Tls13, TLS_AES_256_GCM_SHA384)
+06:50:16.139 Milas istemcisi ayrıldı: 'milas-laptop'
+06:50:16.824 Milas istemcisi bağlandı: 'milas-usb' 193.192.114.127:12348 (Tls13, TLS_AES_256_GCM_SHA384)
+06:52:36.360 Milas istemcisi bağlandı: 'milas-usb' 31.142.16.75:5859 (Tls13, TLS_AES_256_GCM_SHA384)
+06:54:25.451 oturum 1 açıldı (milas-usb)
+06:54:25.580 oturum 1 kapandı
+06:54:26.151 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0, RTT son 145.1 / ort 57.7 ms
+06:54:26.836 oturum 2 açıldı (milas-usb)
+06:54:31.200 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 114.4 / ort 58.8 ms
+06:54:36.257 hız Milas→Torbalı 0.01 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 43.6 / ort 58.5 ms
+06:54:41.297 hız Milas→Torbalı 0.01 MB/s, Torbalı→Milas 0.02 MB/s, oturum 1, RTT son 43.9 / ort 58.2 ms
+06:54:46.348 hız Milas→Torbalı 0.07 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 38.7 / ort 57.9 ms
+06:54:51.397 hız Milas→Torbalı 0.33 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 40.6 / ort 57.6 ms
+06:54:56.446 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 66.7 / ort 57.7 ms
+06:55:01.494 hız Milas→Torbalı 0.33 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 64.4 / ort 57.8 ms
+06:55:06.537 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 123.6 / ort 59 ms
+06:55:11.585 hız Milas→Torbalı 0.33 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 146.6 / ort 60.5 ms
+06:55:16.627 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 44.5 / ort 60.2 ms
+06:55:21.680 hız Milas→Torbalı 0.33 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 62.2 / ort 59.9 ms
+06:55:26.741 hız Milas→Torbalı 0.13 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 73.3 / ort 60.1 ms
+06:55:31.792 hız Milas→Torbalı 0.13 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 158.3 / ort 61.6 ms
+06:55:36.840 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.03 MB/s, oturum 1, RTT son 41.7 / ort 61.3 ms
+06:55:41.889 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 65.4 / ort 61.4 ms
+06:55:46.926 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 54.5 / ort 61.3 ms
+06:55:51.970 hız Milas→Torbalı 0.03 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 54.5 / ort 61.3 ms
+06:55:57.028 hız Milas→Torbalı 0.32 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 41.6 / ort 68.7 ms
+06:56:02.081 hız Milas→Torbalı 0.13 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 106.8 / ort 69.3 ms
+06:56:07.133 hız Milas→Torbalı 0.18 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 63.7 / ort 69.2 ms
+06:56:12.186 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1, RTT son 49.8 / ort 68.9 ms
+06:56:17.229 hız Milas→Torbalı 0.07 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 49.8 / ort 68.9 ms
+06:56:22.269 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 49.7 / ort 76.6 ms
+06:56:27.322 hız Milas→Torbalı 0.19 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 137.6 / ort 77.4 ms
+06:56:32.376 hız Milas→Torbalı 0.08 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 169 / ort 78.6 ms
+06:56:37.409 hız Milas→Torbalı 0.26 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1, RTT son 45.4 / ort 78.2 ms
+06:56:42.457 hız Milas→Torbalı 0.03 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 98.6 / ort 78.4 ms
+06:56:47.495 hız Milas→Torbalı 0.11 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 244.5 / ort 80.5 ms
+06:56:52.541 hız Milas→Torbalı 0.33 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 61.4 / ort 80.3 ms
+06:56:57.594 hız Milas→Torbalı 0.18 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 70 / ort 80.2 ms
+06:57:02.646 hız Milas→Torbalı 0.33 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 47.2 / ort 79.8 ms
+06:57:07.683 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 87.3 / ort 79.9 ms
+06:57:12.738 hız Milas→Torbalı 0.06 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 963.3 / ort 90.4 ms
+06:57:17.794 hız Milas→Torbalı 0.18 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 124.5 / ort 90.8 ms
+06:57:22.841 hız Milas→Torbalı 0.20 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 82.6 / ort 90.7 ms
+06:57:27.894 hız Milas→Torbalı 0.39 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 39.2 / ort 90.1 ms
+06:57:32.230 oturum 2 kapandı
+06:57:32.947 hız Milas→Torbalı 0.03 MB/s, Torbalı→Milas 0.00 MB/s, oturum 0, RTT son 336.9 / ort 92.9 ms
+06:59:45.311 oturum 3 açıldı (milas-usb)
+06:59:46.314 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 187 / ort 96.6 ms
+06:59:51.371 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 132.2 / ort 96.9 ms
+06:59:56.429 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 117.3 / ort 97.1 ms
+07:00:01.481 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 43.7 / ort 96.6 ms
+07:00:06.537 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 125.1 / ort 96.8 ms
+07:00:11.592 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 47.5 / ort 96.4 ms
+07:00:16.647 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 120.2 / ort 96.6 ms
+07:00:38.805 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 512.3 / ort 102 ms
+07:00:43.834 hız Milas→Torbalı 0.02 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 124.7 / ort 102.2 ms
+07:00:48.876 hız Milas→Torbalı 0.32 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 1021.3 / ort 109.4 ms
+07:01:16.043 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.03 MB/s, oturum 1, RTT son 135.7 / ort 109.7 ms
+07:01:21.097 hız Milas→Torbalı 0.45 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 50.5 / ort 109.3 ms
+07:01:26.134 hız Milas→Torbalı 4.27 MB/s, Torbalı→Milas 0.03 MB/s, oturum 1, RTT son 74.2 / ort 109 ms
+07:01:31.165 hız Milas→Torbalı 2.28 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1, RTT son 487.4 / ort 111.8 ms
+07:01:43.238 hız Milas→Torbalı 2.41 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 102.3 / ort 157.5 ms
+07:01:48.276 hız Milas→Torbalı 0.27 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 397.2 / ort 159.2 ms
+07:01:53.311 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 49.7 / ort 158.4 ms
+07:02:17.480 hız Milas→Torbalı 0.00 MB/s, Torbalı→Milas 0.03 MB/s, oturum 1, RTT son 44.9 / ort 155.8 ms
+07:02:22.506 hız Milas→Torbalı 2.18 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1, RTT son 44.9 / ort 155.8 ms
+07:02:27.521 hız Milas→Torbalı 2.55 MB/s, Torbalı→Milas 0.02 MB/s, oturum 1, RTT son 58.4 / ort 159.4 ms
+07:02:32.582 hız Milas→Torbalı 0.83 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1, RTT son 58.4 / ort 159.4 ms
+07:02:38.613 hız Milas→Torbalı 1.04 MB/s, Torbalı→Milas 0.01 MB/s, oturum 1, RTT son 66.5 / ort 173.1 ms
+07:02:43.651 hız Milas→Torbalı 0.44 MB/s, Torbalı→Milas 0.00 MB/s, oturum 1, RTT son 54.5 / ort 172.3 ms
+07:02:57.802 oturum 3 kapandı
+07:03:26.361 Milas istemcisi ayrıldı: 'milas-usb'

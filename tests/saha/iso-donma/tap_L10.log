@@ -1,0 +1,10 @@
+dinleniyor 127.0.0.1:3241 -> 3240
+14:36:57 baglanti (pts-sil=False, gecikme=0.0, patlama=None)
+  10 sn  alici->gonderen 41,978 B  gonderen->alici 2,526,804 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  20 sn  alici->gonderen 1,296,911 B  gonderen->alici 165,161,860 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  30 sn  alici->gonderen 2,612,147 B  gonderen->alici 351,775,356 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  40 sn  alici->gonderen 2,743,216 B  gonderen->alici 375,167,856 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  50 sn  alici->gonderen 2,743,216 B  gonderen->alici 375,167,856 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  60 sn  alici->gonderen 2,743,216 B  gonderen->alici 375,167,856 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+  70 sn  alici->gonderen 2,743,216 B  gonderen->alici 375,167,856 B  pts silinen paket 0  sof duzeltilen 0 (gecikme son 0 ms, en cok 0 ms)
+14:38:12 baglanti kapandi
