@@ -68,7 +68,8 @@ static class Setup
 
     /// <summary>
     /// --paketle: bu exe'den (tek dosya yayını) paket bilgisi gömülü bir kurulum dosyası üretir. İstemci paketi bağlantı kodu
-    /// (usbredir://IP:PORT/PARMAKİZİ) olmadan üretilmez: kurulum soru sormaz.
+    /// (usbredir://IP:PORT/PARMAKİZİ) ile üretilirse kurulum soru sormaz; kod verilmezse istemci paketi de üretilir ve
+    /// bağlantı kodu ilk açılışta yapıştırılır (herkesin kendi sunucusu olan herkese açık kurulumlar için).
     /// </summary>
     public static int Stamp(string? output, string? rol, string? code)
     {
@@ -80,9 +81,9 @@ static class Setup
             if (string.IsNullOrWhiteSpace(output)) throw new ArgumentException("--paketle <output.exe> is required");
             if (rol is not ("sunucu" or "istemci")) throw new ArgumentException("--rol sunucu|istemci is required");
             Package p;
-            if (rol == "istemci")
+            if (rol == "istemci" && code is not null)
             {
-                if (code is null || !ConnectionCode.TryParse(code, out var hp, out var pin) || pin is null)
+                if (!ConnectionCode.TryParse(code, out var hp, out var pin) || pin is null)
                     throw new ArgumentException("the client package needs --kod usbredir://IP:PORT/FINGERPRINT (copy it in the server window)");
                 p = new Package(rol, hp, pin);
             }
