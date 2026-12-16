@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>USBReDirector</AssemblyName>
+    <RootNamespace>Redirector.App</RootNamespace>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>0.5.0</Version>
+    <ApplicationIcon>../../assets/icons/usbredirector.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Redirector.Core\Redirector.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Rol simgeleri: pencere ve tepsi (Theme.cs ShellForm) -->
+    <EmbeddedResource Include="../../assets/icons/sunucu.ico" LogicalName="sunucu.ico" />
+    <EmbeddedResource Include="../../assets/icons/istemci.ico" LogicalName="istemci.ico" />
+    <EmbeddedResource Include="../../assets/icons/usbredirector.ico" LogicalName="usbredirector.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- usbip-win2 istemci aracÄ± (BSD-2-Clause), sunucu rolÃ¼ bunu Ã§aÄŸÄ±rÄ±r -->
+    <None Include="..\..\vendor\usbip-win2\*.exe;..\..\vendor\usbip-win2\*.dll" Link="usbip\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Kurulum kipi (Setup.cs) tek dosyadan kurar: sunucu için usbip-win2 araçları, istemci için usbipd-win MSI'ı gömülü -->
+    <EmbeddedResource Include="..\..\vendor\usbip-win2\*.exe;..\..\vendor\usbip-win2\*.dll" LogicalName="usbip/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\vendor\usbipd-win\usbipd-win_5.3.0_x64.msi" LogicalName="usbipd-win.msi" />
+  </ItemGroup>
+
+  <!-- Kurulum dosyası: tools\paket_olustur.ps1 bu ayarlarla tek dosya, .NET içeren yayın alır.
+       IncludeAllContentForSelfExtract kullanılmaz: AppContext.BaseDirectory geçici klasöre kayar, ayar ve sertifika oraya yazılırdı. -->
+  <PropertyGroup Condition="'$(PublishSingleFile)' == 'true'">
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+</Project>
+
