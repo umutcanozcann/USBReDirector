@@ -42,6 +42,15 @@ dotnet publish src\Redirector.App\Redirector.App.csproj -c Release -p:PublishSin
 
 Single-file, self-contained win-x64; no extra runtime needed on the target.
 
+## Screenshots
+
+![Server window](docs/screenshots/server-window.png)
+
+![Client window](docs/screenshots/client-window.png)
+
+*Addresses, hostnames and certificate fingerprints are frosted (blurred) in
+these captures for privacy; the UI is otherwise unmodified.*
+
 ## Licenses
 
 USBReDirector has no NuGet dependencies. Bundled and downloaded third-party
