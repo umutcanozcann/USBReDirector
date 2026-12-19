@@ -9,7 +9,7 @@
     .\kurulum.ps1 -InstallExport     # usbipd-win (EXPORT tarafı) kurar (winget)
     .\kurulum.ps1 -IncludeWireGuard  # WireGuard kurucusunu da indirir (tünel)
 
-  Mimari (neyin ne olduğu için USB-IP-BILGI-DEVRI.md'ye bak):
+  Mimari (neyin ne olduğu için README.md'ye bak):
     EXPORT (cihaz sahibi PC)  = usbipd-win  → fiziksel USB cihazını ağa açar
     IMPORT (tüketici PC)      = usbip-win2  → cihazı UDE ile yerelde gösterir (Microsoft imzalı, Secure Boot/HVCI açık çalışır)
     TÜNEL (internet)          = WireGuard   → USB/IP'de şifreleme yok; internete çıplak açma
@@ -138,6 +138,6 @@ Write-Host "  • EXPORT (cihaz sahibi PC):  .\kurulum.ps1 -InstallExport   (son
 Write-Host "  • IMPORT (tüketici PC):      .\kurulum.ps1 -InstallImport   (sonra: deps\downloads\$usbipWin2Asset ile kur; usbip.exe attach)"
 Write-Host "  • TÜNEL (internet):          .\kurulum.ps1 -IncludeWireGuard"
 Write-Host "  • İlk hedef cihaz: USB flash/depolama (bulk — gecikmeye toleranslı). Webcam/HID/ses sonra (ISO yok, RTT hassas)."
-Write-Host "  • Ayrıntı: USB-IP-BILGI-DEVRI.md" -ForegroundColor DarkGray
+Write-Host "  • Ayrıntı: README.md" -ForegroundColor DarkGray
 Write-Host ""
 Write-Host 'Hazırlık tamam. Sürücü kurulumu seçilmediyse sistemde hiçbir değişiklik yapılmadı.' -ForegroundColor Green

@@ -39,12 +39,16 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 - **How used:** embedded in the client setup package only; installed as a
   separate, independent program via `msiexec` when missing. It is **not**
   linked into or combined with USBReDirector binaries.
-- **Source / corresponding source:** https://github.com/dorssel/usbipd-win
-- **License text:** https://www.gnu.org/licenses/gpl-3.0.txt
+- **Source / corresponding source:** `usbipd-win-5.3.0-source.zip`, attached to
+  every USBReDirector release next to the installers (GitHub source archive of
+  tag `v5.3.0`, commit `aa3db8b82c4cb5071fd31bc54211606c70886912`); upstream:
+  https://github.com/dorssel/usbipd-win/tree/v5.3.0
+- **License text:** `GPL-3.0.txt`, attached to every release; also
+  https://www.gnu.org/licenses/gpl-3.0.txt
 
 usbipd-win is distributed under the GNU General Public License, version 3.
 It is provided AS IS, without warranty of any kind. The complete corresponding
-machine-readable source is available from the upstream project page above.
+machine-readable source is provided as described above.
 
 ## 3. WireGuard Windows client — MIT
 
