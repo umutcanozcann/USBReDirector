@@ -162,6 +162,10 @@ license is in **THIRD-PARTY-NOTICES.md**.
 source. The bundled modified `usbip-win2` keeps its BSD-2-Clause attribution in `THIRD-PARTY-NOTICES.md`,
 including the GPL source offer for the modified kernel-side code.
 
+## 📄 License
+
+USBReDirector itself: Proprietary — © HopeTech. All rights reserved. See [LICENSE](LICENSE): you may read the source and install and use the official release builds; copying, modification and redistribution require written permission. The third-party components above keep their own licenses.
+
 ---
 
 ## 🔗 Links
