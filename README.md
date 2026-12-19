@@ -138,7 +138,6 @@ USBReDirector/
     Redirector.Upnp/     # UPnP port mapping
   kurulum.ps1            # dependency check/install + start
   tools/paket_olustur.ps1# single-file release bundler (role + code embedding)
-  tests/                 # field test scripts (camera, ISO, upstream)
   docs/screenshots/      # frosted-privacy UI captures
   THIRD-PARTY-NOTICES.md # component-by-component licenses
 ```
@@ -152,15 +151,17 @@ license is in **THIRD-PARTY-NOTICES.md**.
 
 | Component | Source | License |
 |---|---|---|
-| **usbip-win2** (modified) | vadimgrn/usbip-win2 | BSD-2-Clause (bundled in `vendor/`) |
-| **usbipd-win** | dorssel/usbipd-win | GPL-3.0 (installed separately by `msiexec`, not linked, not bundled) |
+| **usbip-win2** 0.9.8.0 client binaries | vadimgrn/usbip-win2 | BSD-2-Clause (bundled in `vendor/`) |
+| **usbipd-win** 5.3.0 | dorssel/usbipd-win | GPL-3.0 (official MSI embedded in the client setup, installed as a separate program by `msiexec`, not linked) |
 | **WireGuard client** | WireGuard LLC | MIT (downloaded by the setup, not bundled) |
 | **.NET runtime** | Microsoft | MIT (self-contained bundle) |
 | **Windows drivers / USB stack** | Microsoft | OS component, not redistributed |
 
-`usbipd-win` is GPL-3.0 and is **not** redistributed: the installer offers to install it from the official
-source. The bundled modified `usbip-win2` keeps its BSD-2-Clause attribution in `THIRD-PARTY-NOTICES.md`,
-including the GPL source offer for the modified kernel-side code.
+`usbipd-win` is GPL-3.0. The client setup carries the official, unmodified `usbipd-win_5.3.0_x64.msi`
+(SHA-256 `1c984914…d938`, identical to the upstream release) and installs it as a separate program. Its complete
+corresponding source is attached to every USBReDirector release as `usbipd-win-5.3.0-source.zip`, together with the
+GPL-3.0 text, and is also available upstream at tag `v5.3.0`. The bundled `usbip-win2` client binaries keep their
+BSD-2-Clause notice in `THIRD-PARTY-NOTICES.md`; no kernel-side code is bundled.
 
 ## 📄 License
 
