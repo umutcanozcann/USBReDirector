@@ -7,7 +7,6 @@ dist/
 deps/
 
 # agent worktrees
-.claude/
 
 # secrets & personal runtime config (certs, pins, allowed clients)
 yapilandirma/

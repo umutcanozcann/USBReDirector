@@ -151,10 +151,10 @@ license is in **THIRD-PARTY-NOTICES.md**.
 
 | Component | Source | License |
 |---|---|---|
-| **usbip-win2** 0.9.8.0 client binaries | vadimgrn/usbip-win2 | BSD-2-Clause (bundled in `vendor/`) |
+| **usbip-win2** 0.9.8.0 client binaries | vadimgrn/usbip-win2 | BSD-2-Clause (bundled in `vendor/`); contains CLI11 and usb.ids (BSD-3-Clause) and spdlog (MIT) |
 | **usbipd-win** 5.3.0 | dorssel/usbipd-win | GPL-3.0 (official MSI embedded in the client setup, installed as a separate program by `msiexec`, not linked) |
 | **WireGuard client** | WireGuard LLC | MIT (downloaded by the setup, not bundled) |
-| **.NET runtime** | Microsoft | MIT (self-contained bundle) |
+| **.NET runtime** | Microsoft | .NET Library License and MIT (self-contained bundle) |
 | **Windows drivers / USB stack** | Microsoft | OS component, not redistributed |
 
 `usbipd-win` is GPL-3.0. The client setup carries the official, unmodified `usbipd-win_5.3.0_x64.msi`
